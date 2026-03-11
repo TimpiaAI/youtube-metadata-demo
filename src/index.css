@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light: #ffffff;
+  --color-dark: #0f0f17;
+}
+
+body {
+  color: var(--color-light);
+  background: var(--color-dark);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
